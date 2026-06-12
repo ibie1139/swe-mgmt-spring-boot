@@ -1,0 +1,21 @@
+### GET request to example server
+GET http://localhost:8080
+
+### Get all software engineers
+GET http://localhost:8080/api/v1/software-engineers
+
+### Get request to get one software engineer by Id
+GET http://localhost:8080/api/v1/software-engineers/2
+
+#{
+#  "name": "Jamila",
+#  "techStack": "C++, Angular, Python"
+#}
+### Send POST request to add a new software engineer
+POST http://localhost:8080/api/v1/software-engineers
+Content-Type: application/json
+
+{
+  "name": "Tom",
+  "techStack": "Java, Spring, React, Kafka"
+}

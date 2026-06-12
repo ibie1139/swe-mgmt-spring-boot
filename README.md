@@ -1,2 +1,5 @@
 # swe-mgmt-spring-boot
-SpringBoot starter project for CRUD operations on SWE management.
+**A SpringBoot beginner project implementing CRUD operations from database.**
+- CRUD operations on SWE management.
+
+Tech Stacks: **Spring Boot, Docker, PostGreSQL**
